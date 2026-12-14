@@ -1,0 +1,3 @@
+EmailEvents
+| where EmailDirection == "Inbound" and DeliveryAction == "Blocked"
+| project NetworkMessageId, RecipientEmailAddress

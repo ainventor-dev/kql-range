@@ -1,0 +1,97 @@
+{
+  "01": {
+    "columns": [
+      "NetworkMessageId",
+      "RecipientEmailAddress"
+    ],
+    "rows": 1,
+    "sha256": "659811d248462cef90e53051a5bdc5fa041ebdc03520b7f743dfee46f35c7dfe"
+  },
+  "02": {
+    "columns": [
+      "DeviceName",
+      "AccountName",
+      "ReportId"
+    ],
+    "rows": 7,
+    "sha256": "720d80d661434ebec09e20cb3be25031ab6dcb17e125a7e77a3abab21e0f5dbb"
+  },
+  "03": {
+    "columns": [
+      "BucketUtc",
+      "Failures"
+    ],
+    "rows": 7,
+    "sha256": "38619a6457a544aa3ce8450c0db376adb9754e1799328af30788720373de7b64"
+  },
+  "04": {
+    "columns": [
+      "NetworkMessageId",
+      "AccountUpn"
+    ],
+    "rows": 2,
+    "sha256": "fa19434a198b7f90aef2bc8e90e63d4c3f2e3b6595b5384370ffa10eb9efe0ce"
+  },
+  "05": {
+    "columns": [
+      "DeviceName",
+      "AccountName",
+      "ReportId"
+    ],
+    "rows": 6,
+    "sha256": "3f3c40d23e0275bc3fe8ec43d701906e9ac41bc5ca7bb5ce0e6e228370578d1d"
+  },
+  "06": {
+    "columns": [
+      "DeviceName",
+      "Destinations"
+    ],
+    "rows": 4,
+    "sha256": "a622158754d3d703ffa8c45ec0c6850ef382e9397b4c32837450da0653645fea"
+  },
+  "07": {
+    "columns": [
+      "DeviceName",
+      "ProcessReportId",
+      "NetworkReportId"
+    ],
+    "rows": 4,
+    "sha256": "0b7ae1cd79678439a395bbf5dac5a499f94e93558b463c1cba14cdc7ec6e981e"
+  },
+  "08": {
+    "columns": [
+      "DeviceName",
+      "ReportId",
+      "BatchId"
+    ],
+    "rows": 6,
+    "sha256": "fb1df35425ee48e7923d8e01ed91bd26aa5b306de41735e8bc42088e520a4c33"
+  },
+  "09": {
+    "columns": [
+      "AccountUpn",
+      "ActionType"
+    ],
+    "rows": 5,
+    "sha256": "7ac6c126b1f87a89b13bf43d54d80d421ee3d3b2cd76a67956e665340cd50603"
+  },
+  "10": {
+    "columns": [
+      "AccountUpn",
+      "DeviceName",
+      "RemoteIP"
+    ],
+    "rows": 2,
+    "sha256": "e6cb2a1a58526f4dbb9101774a7d315d482f6a753c36a154847dfeb7445dd70a"
+  },
+  "11": {
+    "columns": [
+      "SourceDevice",
+      "DestinationDevice",
+      "AccountName",
+      "HopUtc"
+    ],
+    "rows": 2,
+    "sha256": "c1c972ebde8ed3afeaf853ca931006d6c8c30b33f097e29ea4f3d7805a804830"
+  }
+}

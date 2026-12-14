@@ -1,0 +1,4 @@
+IdentityLogonEvents
+| where IPAddress == "203.0.113.77"
+| summarize arg_max(Timestamp, ActionType) by AccountUpn
+| project AccountUpn, ActionType

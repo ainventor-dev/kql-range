@@ -1,0 +1,93 @@
+{
+  "id": "dispatch-relay",
+  "title": "Dispatch Relay",
+  "difficulty": "intermediate",
+  "tenant": "Northwind Lattice Logistics",
+  "version": "1.0.0",
+  "expected_skills": [
+    "UTC timeline",
+    "process-instance correlation",
+    "incident scoping",
+    "evidence limits"
+  ],
+  "tables": {
+    "DeviceProcessEvents": {
+      "file": "DeviceProcessEvents.csv",
+      "rows": 6,
+      "sha256": "fb1bf13ce6ae25c0aa1f4f6bb63f33a10b5117863b60b3764e147809b71b0e3e",
+      "columns": [
+        {
+          "name": "Timestamp",
+          "type": "datetime"
+        },
+        {
+          "name": "DeviceId",
+          "type": "string"
+        },
+        {
+          "name": "DeviceName",
+          "type": "string"
+        },
+        {
+          "name": "AccountName",
+          "type": "string"
+        },
+        {
+          "name": "FileName",
+          "type": "string"
+        },
+        {
+          "name": "InitiatingProcessFileName",
+          "type": "string"
+        },
+        {
+          "name": "ReportId",
+          "type": "long"
+        }
+      ]
+    },
+    "DeviceNetworkEvents": {
+      "file": "DeviceNetworkEvents.csv",
+      "rows": 6,
+      "sha256": "f6d1600f13315759f5d314ee42b51c6348ef4eb5adf032ad670e342a71f3ac5d",
+      "columns": [
+        {
+          "name": "Timestamp",
+          "type": "datetime"
+        },
+        {
+          "name": "DeviceId",
+          "type": "string"
+        },
+        {
+          "name": "DeviceName",
+          "type": "string"
+        },
+        {
+          "name": "InitiatingProcessFileName",
+          "type": "string"
+        },
+        {
+          "name": "InitiatingProcessCreationTime",
+          "type": "datetime"
+        },
+        {
+          "name": "RemoteIP",
+          "type": "string"
+        },
+        {
+          "name": "RemoteUrl",
+          "type": "string"
+        },
+        {
+          "name": "ActionType",
+          "type": "string"
+        },
+        {
+          "name": "ReportId",
+          "type": "long"
+        }
+      ]
+    }
+  }
+}

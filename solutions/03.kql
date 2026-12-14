@@ -1,0 +1,4 @@
+DeviceLogonEvents
+| where ActionType == "LogonFailed"
+| summarize Failures=count() by Bucket=bin(Timestamp, 30m)
+| project BucketUtc=format_datetime(Bucket, "yyyy-MM-dd HH:mm"), Failures

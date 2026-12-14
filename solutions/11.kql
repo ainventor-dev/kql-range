@@ -1,0 +1,25 @@
+let Entry = DeviceLogonEvents
+| where RemoteIP == "203.0.113.77" and ActionType == "LogonSuccess" and LogonType == "RemoteInteractive"
+| top 1 by Timestamp asc;
+let EntryDevice = toscalar(Entry | project DeviceName);
+let EntryTime = toscalar(Entry | project Timestamp);
+let Sources = datatable(RemoteIP:string, SourceDevice:string) [
+    "203.0.113.23", "station-03.nwlattice.example",
+    "203.0.113.25", "station-05.nwlattice.example"
+];
+let RemoteLogons = DeviceLogonEvents
+| where Timestamp > EntryTime and Timestamp <= datetime(2026-12-03T10:00:00Z)
+| where ActionType == "LogonSuccess" and LogonType in ("Network", "RemoteInteractive")
+| join kind=inner (Sources) on RemoteIP
+| where SourceDevice != DeviceName
+| project Timestamp, SourceDevice, DestinationDevice=DeviceName, AccountName;
+let FirstHops = RemoteLogons | where SourceDevice == EntryDevice;
+let SecondHops = RemoteLogons
+| join kind=inner (FirstHops | project Pivot=DestinationDevice, PivotTime=Timestamp)
+    on $left.SourceDevice == $right.Pivot
+| where Timestamp > PivotTime
+| project Timestamp, SourceDevice, DestinationDevice, AccountName;
+union FirstHops, SecondHops
+| order by Timestamp asc
+| project SourceDevice, DestinationDevice, AccountName,
+    HopUtc=strcat(format_datetime(Timestamp, "yyyy-MM-dd"), "T", format_datetime(Timestamp, "HH:mm:ss"), "Z")

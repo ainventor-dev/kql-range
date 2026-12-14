@@ -1,0 +1,7 @@
+Timestamp,DeviceId,DeviceName,AccountName,FileName,InitiatingProcessFileName,ReportId
+2026-12-13T09:08:00Z,nwl-station-05,station-05.nwlattice.example,operator-05,relay-sync.exe,taskeng.exe,101
+2026-12-13T09:11:00Z,nwl-station-03,station-03.nwlattice.example,operator-03,browser.exe,explorer.exe,102
+2026-12-13T09:13:00Z,nwl-station-03,station-03.nwlattice.example,operator-03,relay-sync.exe,taskeng.exe,103
+2026-12-13T09:15:00Z,nwl-station-03,station-03.nwlattice.example,operator-03,relay-sync.exe,explorer.exe,104
+2026-12-13T09:16:00Z,nwl-station-05,station-05.nwlattice.example,operator-05,browser.exe,explorer.exe,105
+2026-12-13T09:17:00Z,nwl-station-08,station-08.nwlattice.example,operator-08,relay-sync.exe,taskeng.exe,106

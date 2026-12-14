@@ -1,0 +1,4 @@
+DeviceNetworkEvents
+| where InitiatingProcessFileName == "route-export.exe" and ActionType == "ConnectionSuccess"
+| summarize IPs=make_set(RemoteIP) by DeviceName
+| project DeviceName, Destinations=strcat_array(array_sort_asc(IPs), "|")

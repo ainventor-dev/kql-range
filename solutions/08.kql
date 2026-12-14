@@ -1,0 +1,5 @@
+DeviceProcessEvents
+| where FileName == "route-export.exe"
+| parse ProcessCommandLine with "route-export.exe --batch=" BatchId:string " --mode=preview"
+| where isnotempty(BatchId)
+| project DeviceName, ReportId, BatchId

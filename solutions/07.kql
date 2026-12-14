@@ -1,0 +1,11 @@
+DeviceProcessEvents
+| where FileName == "route-export.exe"
+| project DeviceId, DeviceName, ProcessTime=Timestamp, ProcessReportId=ReportId
+| join kind=inner (
+    DeviceNetworkEvents
+    | where RemoteIP == "198.51.100.81" and InitiatingProcessFileName == "route-export.exe"
+        and ActionType == "ConnectionSuccess"
+    | project DeviceId, NetworkTime=Timestamp, NetworkReportId=ReportId
+) on DeviceId
+| where NetworkTime between (ProcessTime .. (ProcessTime + 5m))
+| project DeviceName, ProcessReportId, NetworkReportId

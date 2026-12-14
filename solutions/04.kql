@@ -1,0 +1,11 @@
+EmailEvents
+| where SenderFromAddress == "notices@route-review.nwlattice.example"
+    and EmailDirection == "Inbound" and DeliveryAction == "Delivered"
+| project NetworkMessageId, RecipientEmailAddress, MailTime=Timestamp
+| join kind=inner (
+    IdentityLogonEvents
+    | where IPAddress == "203.0.113.77" and ActionType == "LogonSuccess"
+    | project AccountUpn, IdentityTime=Timestamp
+) on $left.RecipientEmailAddress == $right.AccountUpn
+| where IdentityTime > MailTime
+| distinct NetworkMessageId, AccountUpn

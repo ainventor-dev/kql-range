@@ -1,0 +1,17 @@
+let DeviceProcessEvents = datatable(Timestamp:datetime, DeviceId:string, DeviceName:string, AccountName:string, FileName:string, InitiatingProcessFileName:string, ReportId:long) [
+  datetime(2026-12-13T09:08:00Z), "nwl-station-05", "station-05.nwlattice.example", "operator-05", "relay-sync.exe", "taskeng.exe", 101,
+  datetime(2026-12-13T09:11:00Z), "nwl-station-03", "station-03.nwlattice.example", "operator-03", "browser.exe", "explorer.exe", 102,
+  datetime(2026-12-13T09:13:00Z), "nwl-station-03", "station-03.nwlattice.example", "operator-03", "relay-sync.exe", "taskeng.exe", 103,
+  datetime(2026-12-13T09:15:00Z), "nwl-station-03", "station-03.nwlattice.example", "operator-03", "relay-sync.exe", "explorer.exe", 104,
+  datetime(2026-12-13T09:16:00Z), "nwl-station-05", "station-05.nwlattice.example", "operator-05", "browser.exe", "explorer.exe", 105,
+  datetime(2026-12-13T09:17:00Z), "nwl-station-08", "station-08.nwlattice.example", "operator-08", "relay-sync.exe", "taskeng.exe", 106
+];
+let DeviceNetworkEvents = datatable(Timestamp:datetime, DeviceId:string, DeviceName:string, InitiatingProcessFileName:string, InitiatingProcessCreationTime:datetime, RemoteIP:string, RemoteUrl:string, ActionType:string, ReportId:long) [
+  datetime(2026-12-13T09:08:09Z), "nwl-station-05", "station-05.nwlattice.example", "relay-sync.exe", datetime(2026-12-13T09:08:00Z), "192.0.2.20", "relay.nwlattice.example", "ConnectionSuccess", 201,
+  datetime(2026-12-13T09:13:08Z), "nwl-station-03", "station-03.nwlattice.example", "relay-sync.exe", datetime(2026-12-13T09:13:00Z), "192.0.2.20", "relay.nwlattice.example", "ConnectionSuccess", 202,
+  datetime(2026-12-13T09:15:14Z), "nwl-station-03", "station-03.nwlattice.example", "relay-sync.exe", datetime(2026-12-13T09:15:00Z), "198.51.100.47", "relay-status.example", "ConnectionFailed", 203,
+  datetime(2026-12-13T09:15:34Z), "nwl-station-03", "station-03.nwlattice.example", "relay-sync.exe", datetime(2026-12-13T09:15:00Z), "198.51.100.47", "relay-status.example", "ConnectionSuccess", 204,
+  datetime(2026-12-13T09:16:02Z), "nwl-station-03", "station-03.nwlattice.example", "browser.exe", datetime(2026-12-13T09:11:00Z), "203.0.113.10", "dispatch.nwlattice.example", "ConnectionSuccess", 205,
+  datetime(2026-12-13T09:17:07Z), "nwl-station-08", "station-08.nwlattice.example", "relay-sync.exe", datetime(2026-12-13T09:17:00Z), "192.0.2.20", "relay.nwlattice.example", "ConnectionSuccess", 206
+];
+DeviceProcessEvents | take 5

@@ -1,0 +1,3 @@
+DeviceProcessEvents
+| where FileName == "route-export.exe"
+| project DeviceName, AccountName, ReportId

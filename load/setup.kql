@@ -1,0 +1,559 @@
+.create table DeviceProcessEvents (Timestamp:datetime, DeviceId:string, DeviceName:string, ActionType:string, AccountName:string, FileName:string, ProcessCommandLine:string, InitiatingProcessFileName:string, ReportId:long)
+
+.ingest inline into table DeviceProcessEvents with (format='csv') <|
+2026-12-03T07:02:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,dispatch.exe,dispatch.exe,explorer.exe,59
+2026-12-03T07:03:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,browser.exe,browser.exe,explorer.exe,11
+2026-12-03T07:07:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,dispatch.exe,dispatch.exe,explorer.exe,18
+2026-12-03T07:08:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,96
+2026-12-03T07:10:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,browser.exe,browser.exe,explorer.exe,41
+2026-12-03T07:12:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,inventory.exe,inventory.exe,explorer.exe,33
+2026-12-03T07:15:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,inventory.exe,inventory.exe,explorer.exe,78
+2026-12-03T07:15:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,browser.exe,browser.exe,explorer.exe,92
+2026-12-03T07:18:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,dispatch.exe,dispatch.exe,explorer.exe,98
+2026-12-03T07:19:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,12
+2026-12-03T07:23:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,browser.exe,browser.exe,explorer.exe,8
+2026-12-03T07:25:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,browser.exe,browser.exe,explorer.exe,66
+2026-12-03T07:29:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,dispatch.exe,dispatch.exe,explorer.exe,86
+2026-12-03T07:37:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,inventory.exe,inventory.exe,explorer.exe,99
+2026-12-03T07:38:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,inventory.exe,inventory.exe,explorer.exe,70
+2026-12-03T07:41:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,inventory.exe,inventory.exe,explorer.exe,47
+2026-12-03T07:43:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,inventory.exe,inventory.exe,explorer.exe,38
+2026-12-03T07:44:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,24
+2026-12-03T07:45:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,dispatch.exe,dispatch.exe,explorer.exe,94
+2026-12-03T07:51:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,dispatch.exe,dispatch.exe,explorer.exe,75
+2026-12-03T07:53:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,browser.exe,browser.exe,explorer.exe,88
+2026-12-03T07:53:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,inventory.exe,inventory.exe,explorer.exe,95
+2026-12-03T07:58:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,inventory.exe,inventory.exe,explorer.exe,50
+2026-12-03T07:58:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,inventory.exe,inventory.exe,explorer.exe,87
+2026-12-03T08:05:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,inventory.exe,inventory.exe,explorer.exe,77
+2026-12-03T08:11:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,dispatch.exe,dispatch.exe,explorer.exe,43
+2026-12-03T08:12:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,inventory.exe,inventory.exe,explorer.exe,79
+2026-12-03T08:16:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,dispatch.exe,dispatch.exe,explorer.exe,83
+2026-12-03T08:20:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,inventory.exe,inventory.exe,explorer.exe,69
+2026-12-03T08:33:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,inventory.exe,inventory.exe,explorer.exe,28
+2026-12-03T08:35:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,dispatch.exe,dispatch.exe,explorer.exe,6
+2026-12-03T08:35:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,browser.exe,browser.exe,explorer.exe,10
+2026-12-03T08:38:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,inventory.exe,inventory.exe,explorer.exe,100
+2026-12-03T08:39:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,inventory.exe,inventory.exe,explorer.exe,56
+2026-12-03T08:45:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,inventory.exe,inventory.exe,explorer.exe,49
+2026-12-03T08:49:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,browser.exe,browser.exe,explorer.exe,65
+2026-12-03T08:52:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,dispatch.exe,dispatch.exe,explorer.exe,37
+2026-12-03T08:56:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,inventory.exe,inventory.exe,explorer.exe,52
+2026-12-03T08:58:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,browser.exe,browser.exe,explorer.exe,35
+2026-12-03T08:58:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,dispatch.exe,dispatch.exe,explorer.exe,73
+2026-12-03T08:59:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,60
+2026-12-03T09:02:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,browser.exe,browser.exe,explorer.exe,80
+2026-12-03T09:04:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,browser.exe,browser.exe,explorer.exe,90
+2026-12-03T09:09:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,browser.exe,browser.exe,explorer.exe,30
+2026-12-03T09:10:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,84
+2026-12-03T09:11:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,browser.exe,browser.exe,explorer.exe,21
+2026-12-03T09:12:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,dispatch.exe,dispatch.exe,explorer.exe,74
+2026-12-03T09:15:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,dispatch.exe,dispatch.exe,explorer.exe,91
+2026-12-03T09:16:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,dispatch.exe,dispatch.exe,explorer.exe,93
+2026-12-03T09:20:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,dispatch.exe,dispatch.exe,explorer.exe,5
+2026-12-03T09:21:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,inventory.exe,inventory.exe,explorer.exe,9
+2026-12-03T09:27:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,dispatch.exe,dispatch.exe,explorer.exe,85
+2026-12-03T09:30:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,inventory.exe,inventory.exe,explorer.exe,19
+2026-12-03T09:34:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,browser.exe,browser.exe,explorer.exe,27
+2026-12-03T09:36:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,dispatch.exe,dispatch.exe,explorer.exe,20
+2026-12-03T09:37:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,route-export.exe,route-export.exe --batch=RTE-614 --mode=preview,dispatch.exe,101
+2026-12-03T09:42:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,browser.exe,browser.exe,explorer.exe,7
+2026-12-03T09:43:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,route-export.exe,route-export.exe --batch=RTE-220 --mode=preview,dispatch.exe,103
+2026-12-03T09:44:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,browser.exe,browser.exe,explorer.exe,3
+2026-12-03T09:44:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,browser.exe,browser.exe,explorer.exe,64
+2026-12-03T09:49:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,svc-routing,route-export.exe,route-export.exe --batch=RTE-614 --mode=preview,taskeng.exe,104
+2026-12-03T09:54:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,route-export.exe,route-export.exe --batch=RTE-614 --mode=preview,dispatch.exe,102
+2026-12-03T09:56:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,dispatch.exe,dispatch.exe,explorer.exe,54
+2026-12-03T09:58:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,browser.exe,browser.exe,explorer.exe,53
+2026-12-03T09:58:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,browser.exe,browser.exe,explorer.exe,57
+2026-12-03T09:58:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,route-export.exe,route-export.exe --batch=RTE-615 --mode=preview,dispatch.exe,105
+2026-12-03T10:07:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,svc-routing,route-export.exe,route-export.exe --batch=RTE-000 --mode=preview,taskeng.exe,106
+2026-12-03T10:20:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,route-export.exe,route-export.exe --help,dispatch.exe,107
+2026-12-03T10:22:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,browser.exe,browser.exe,explorer.exe,23
+2026-12-03T10:22:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,dispatch.exe,dispatch.exe,explorer.exe,34
+2026-12-03T10:23:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,browser.exe,browser.exe,explorer.exe,40
+2026-12-03T10:28:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,inventory.exe,inventory.exe,explorer.exe,97
+2026-12-03T10:29:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,inventory.exe,inventory.exe,explorer.exe,25
+2026-12-03T10:33:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,inventory.exe,inventory.exe,explorer.exe,61
+2026-12-03T10:34:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,dispatch.exe,dispatch.exe,explorer.exe,31
+2026-12-03T10:36:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,browser.exe,browser.exe,explorer.exe,1
+2026-12-03T10:36:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,dispatch.exe,dispatch.exe,explorer.exe,39
+2026-12-03T10:41:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,inventory.exe,inventory.exe,explorer.exe,15
+2026-12-03T10:43:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,inventory.exe,inventory.exe,explorer.exe,17
+2026-12-03T10:44:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,browser.exe,browser.exe,explorer.exe,14
+2026-12-03T10:45:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,dispatch.exe,dispatch.exe,explorer.exe,2
+2026-12-03T10:45:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,inventory.exe,inventory.exe,explorer.exe,48
+2026-12-03T11:00:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,browser.exe,browser.exe,explorer.exe,4
+2026-12-03T11:02:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,dispatch.exe,dispatch.exe,explorer.exe,55
+2026-12-03T11:02:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,browser.exe,browser.exe,explorer.exe,82
+2026-12-03T11:03:00Z,nwl-station-10,station-10.nwlattice.example,ProcessCreated,operator-10,browser.exe,browser.exe,explorer.exe,71
+2026-12-03T11:03:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,72
+2026-12-03T11:06:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,browser.exe,browser.exe,explorer.exe,68
+2026-12-03T11:19:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,browser.exe,browser.exe,explorer.exe,58
+2026-12-03T11:28:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,dispatch.exe,dispatch.exe,explorer.exe,22
+2026-12-03T11:35:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,browser.exe,browser.exe,explorer.exe,62
+2026-12-03T11:37:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,browser.exe,browser.exe,explorer.exe,16
+2026-12-03T11:37:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,browser.exe,browser.exe,explorer.exe,44
+2026-12-03T11:38:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,dispatch.exe,dispatch.exe,explorer.exe,45
+2026-12-03T11:39:00Z,nwl-station-05,station-05.nwlattice.example,ProcessCreated,operator-05,browser.exe,browser.exe,explorer.exe,42
+2026-12-03T11:39:00Z,nwl-station-08,station-08.nwlattice.example,ProcessCreated,operator-08,inventory.exe,inventory.exe,explorer.exe,81
+2026-12-03T11:46:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,dispatch.exe,dispatch.exe,explorer.exe,51
+2026-12-03T11:48:00Z,nwl-station-06,station-06.nwlattice.example,ProcessCreated,operator-06,dispatch.exe,dispatch.exe,explorer.exe,67
+2026-12-03T11:50:00Z,nwl-station-03,station-03.nwlattice.example,ProcessCreated,operator-03,browser.exe,browser.exe,explorer.exe,76
+2026-12-03T11:51:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,inventory.exe,inventory.exe,explorer.exe,89
+2026-12-03T11:52:00Z,nwl-station-00,station-00.nwlattice.example,ProcessCreated,operator-00,dispatch.exe,dispatch.exe,explorer.exe,13
+2026-12-03T11:53:00Z,nwl-station-01,station-01.nwlattice.example,ProcessCreated,operator-01,inventory.exe,inventory.exe,explorer.exe,26
+2026-12-03T11:58:00Z,nwl-station-02,station-02.nwlattice.example,ProcessCreated,operator-02,dispatch.exe,dispatch.exe,explorer.exe,63
+2026-12-03T12:07:00Z,nwl-station-07,station-07.nwlattice.example,ProcessCreated,operator-07,dispatch.exe,dispatch.exe,explorer.exe,32
+2026-12-03T12:13:00Z,nwl-station-11,station-11.nwlattice.example,ProcessCreated,operator-11,dispatch.exe,dispatch.exe,explorer.exe,36
+2026-12-03T12:19:00Z,nwl-station-09,station-09.nwlattice.example,ProcessCreated,operator-09,inventory.exe,inventory.exe,explorer.exe,46
+2026-12-03T12:26:00Z,nwl-station-04,station-04.nwlattice.example,ProcessCreated,operator-04,inventory.exe,inventory.exe,explorer.exe,29
+
+.create table DeviceLogonEvents (Timestamp:datetime, DeviceId:string, DeviceName:string, ActionType:string, AccountName:string, LogonType:string, RemoteIP:string, ReportId:long)
+
+.ingest inline into table DeviceLogonEvents with (format='csv') <|
+2026-12-03T07:02:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,59
+2026-12-03T07:03:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,11
+2026-12-03T07:07:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,18
+2026-12-03T07:08:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,96
+2026-12-03T07:10:00Z,nwl-station-04,station-04.nwlattice.example,LogonFailed,operator-04,Interactive,192.0.2.24,41
+2026-12-03T07:12:00Z,nwl-station-08,station-08.nwlattice.example,LogonFailed,operator-08,Interactive,192.0.2.28,33
+2026-12-03T07:15:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,78
+2026-12-03T07:15:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,92
+2026-12-03T07:18:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,98
+2026-12-03T07:19:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,12
+2026-12-03T07:23:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,8
+2026-12-03T07:25:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,66
+2026-12-03T07:29:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,86
+2026-12-03T07:37:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,99
+2026-12-03T07:38:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,70
+2026-12-03T07:41:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,47
+2026-12-03T07:43:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,38
+2026-12-03T07:44:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,24
+2026-12-03T07:45:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,94
+2026-12-03T07:51:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,75
+2026-12-03T07:53:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,88
+2026-12-03T07:53:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,95
+2026-12-03T07:58:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,50
+2026-12-03T07:58:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,87
+2026-12-03T08:05:00Z,nwl-station-04,station-04.nwlattice.example,LogonSuccess,operator-04,Interactive,192.0.2.24,77
+2026-12-03T08:11:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,43
+2026-12-03T08:12:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,79
+2026-12-03T08:16:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,83
+2026-12-03T08:20:00Z,nwl-station-08,station-08.nwlattice.example,LogonSuccess,operator-08,Interactive,192.0.2.28,69
+2026-12-03T08:33:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,28
+2026-12-03T08:35:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,6
+2026-12-03T08:35:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,10
+2026-12-03T08:38:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,100
+2026-12-03T08:39:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,56
+2026-12-03T08:45:00Z,nwl-station-00,station-00.nwlattice.example,LogonFailed,operator-00,Interactive,192.0.2.20,49
+2026-12-03T08:49:00Z,nwl-station-04,station-04.nwlattice.example,LogonFailed,operator-04,Interactive,192.0.2.24,65
+2026-12-03T08:52:00Z,nwl-station-00,station-00.nwlattice.example,LogonSuccess,operator-00,Interactive,192.0.2.20,37
+2026-12-03T08:56:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,52
+2026-12-03T08:58:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,35
+2026-12-03T08:58:00Z,nwl-station-00,station-00.nwlattice.example,LogonFailed,operator-00,Interactive,192.0.2.20,73
+2026-12-03T08:59:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,60
+2026-12-03T09:02:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,80
+2026-12-03T09:04:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,90
+2026-12-03T09:09:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,30
+2026-12-03T09:10:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,84
+2026-12-03T09:11:00Z,nwl-station-08,station-08.nwlattice.example,LogonSuccess,operator-08,Interactive,192.0.2.28,21
+2026-12-03T09:12:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,74
+2026-12-03T09:15:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,91
+2026-12-03T09:16:00Z,nwl-station-08,station-08.nwlattice.example,LogonSuccess,operator-08,Interactive,192.0.2.28,93
+2026-12-03T09:20:00Z,nwl-station-04,station-04.nwlattice.example,LogonSuccess,operator-04,Interactive,192.0.2.24,5
+2026-12-03T09:21:00Z,nwl-station-08,station-08.nwlattice.example,LogonFailed,operator-08,Interactive,192.0.2.28,9
+2026-12-03T09:27:00Z,nwl-station-00,station-00.nwlattice.example,LogonSuccess,operator-00,Interactive,192.0.2.20,85
+2026-12-03T09:30:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,19
+2026-12-03T09:30:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,RemoteInteractive,203.0.113.77,101
+2026-12-03T09:34:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,27
+2026-12-03T09:35:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,RemoteInteractive,203.0.113.77,102
+2026-12-03T09:36:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,20
+2026-12-03T09:37:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-03,RemoteInteractive,192.0.2.31,109
+2026-12-03T09:42:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,7
+2026-12-03T09:42:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,RemoteInteractive,203.0.113.77,104
+2026-12-03T09:44:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,3
+2026-12-03T09:44:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,64
+2026-12-03T09:46:00Z,nwl-station-10,station-10.nwlattice.example,LogonFailed,operator-10,RemoteInteractive,203.0.113.77,106
+2026-12-03T09:47:00Z,nwl-station-08,station-08.nwlattice.example,LogonSuccess,operator-08,RemoteInteractive,203.0.113.77,105
+2026-12-03T09:52:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,RemoteInteractive,203.0.113.77,103
+2026-12-03T09:56:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,54
+2026-12-03T09:58:00Z,nwl-station-04,station-04.nwlattice.example,LogonSuccess,operator-04,Interactive,192.0.2.24,53
+2026-12-03T09:58:00Z,nwl-station-08,station-08.nwlattice.example,LogonFailed,operator-08,Interactive,192.0.2.28,57
+2026-12-03T10:05:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,203.0.113.77,107
+2026-12-03T10:16:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,RemoteInteractive,203.0.113.77,108
+2026-12-03T10:22:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,23
+2026-12-03T10:22:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,34
+2026-12-03T10:23:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,40
+2026-12-03T10:28:00Z,nwl-station-00,station-00.nwlattice.example,LogonFailed,operator-00,Interactive,192.0.2.20,97
+2026-12-03T10:29:00Z,nwl-station-00,station-00.nwlattice.example,LogonFailed,operator-00,Interactive,192.0.2.20,25
+2026-12-03T10:33:00Z,nwl-station-00,station-00.nwlattice.example,LogonSuccess,operator-00,Interactive,192.0.2.20,61
+2026-12-03T10:34:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,31
+2026-12-03T10:36:00Z,nwl-station-00,station-00.nwlattice.example,LogonFailed,operator-00,Interactive,192.0.2.20,1
+2026-12-03T10:36:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,39
+2026-12-03T10:41:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,15
+2026-12-03T10:43:00Z,nwl-station-04,station-04.nwlattice.example,LogonFailed,operator-04,Interactive,192.0.2.24,17
+2026-12-03T10:44:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,14
+2026-12-03T10:45:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,2
+2026-12-03T10:45:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,48
+2026-12-03T11:00:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,4
+2026-12-03T11:02:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,55
+2026-12-03T11:02:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,82
+2026-12-03T11:03:00Z,nwl-station-10,station-10.nwlattice.example,LogonSuccess,operator-10,Interactive,192.0.2.30,71
+2026-12-03T11:03:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,72
+2026-12-03T11:06:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,68
+2026-12-03T11:19:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,58
+2026-12-03T11:28:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,22
+2026-12-03T11:35:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,62
+2026-12-03T11:37:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,16
+2026-12-03T11:37:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,44
+2026-12-03T11:38:00Z,nwl-station-08,station-08.nwlattice.example,LogonSuccess,operator-08,Interactive,192.0.2.28,45
+2026-12-03T11:39:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-05,Interactive,192.0.2.25,42
+2026-12-03T11:39:00Z,nwl-station-08,station-08.nwlattice.example,LogonFailed,operator-08,Interactive,192.0.2.28,81
+2026-12-03T11:46:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,51
+2026-12-03T11:48:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,operator-06,Interactive,192.0.2.26,67
+2026-12-03T11:50:00Z,nwl-station-03,station-03.nwlattice.example,LogonSuccess,operator-03,Interactive,192.0.2.23,76
+2026-12-03T11:51:00Z,nwl-station-04,station-04.nwlattice.example,LogonFailed,operator-04,Interactive,192.0.2.24,89
+2026-12-03T11:52:00Z,nwl-station-00,station-00.nwlattice.example,LogonSuccess,operator-00,Interactive,192.0.2.20,13
+2026-12-03T11:53:00Z,nwl-station-01,station-01.nwlattice.example,LogonSuccess,operator-01,Interactive,192.0.2.21,26
+2026-12-03T11:58:00Z,nwl-station-02,station-02.nwlattice.example,LogonSuccess,operator-02,Interactive,192.0.2.22,63
+2026-12-03T12:07:00Z,nwl-station-07,station-07.nwlattice.example,LogonSuccess,operator-07,Interactive,192.0.2.27,32
+2026-12-03T12:13:00Z,nwl-station-11,station-11.nwlattice.example,LogonSuccess,operator-11,Interactive,192.0.2.31,36
+2026-12-03T12:19:00Z,nwl-station-09,station-09.nwlattice.example,LogonSuccess,operator-09,Interactive,192.0.2.29,46
+2026-12-03T12:26:00Z,nwl-station-04,station-04.nwlattice.example,LogonSuccess,operator-04,Interactive,192.0.2.24,29
+2026-12-03T09:40:00Z,nwl-station-05,station-05.nwlattice.example,LogonSuccess,operator-03,Network,203.0.113.23,110
+2026-12-03T09:49:00Z,nwl-station-06,station-06.nwlattice.example,LogonSuccess,svc-routing,RemoteInteractive,203.0.113.25,111
+
+.create table DeviceNetworkEvents (Timestamp:datetime, DeviceId:string, DeviceName:string, ActionType:string, RemoteIP:string, RemotePort:int, RemoteUrl:string, InitiatingProcessFileName:string, ReportId:long)
+
+.ingest inline into table DeviceNetworkEvents with (format='csv') <|
+2026-12-03T07:02:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,59
+2026-12-03T07:03:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,11
+2026-12-03T07:07:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,18
+2026-12-03T07:08:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,96
+2026-12-03T07:10:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,browser.exe,41
+2026-12-03T07:12:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,33
+2026-12-03T07:15:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,inventory.exe,78
+2026-12-03T07:15:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,92
+2026-12-03T07:18:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,98
+2026-12-03T07:19:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,12
+2026-12-03T07:23:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,8
+2026-12-03T07:25:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,66
+2026-12-03T07:29:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,86
+2026-12-03T07:37:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,99
+2026-12-03T07:38:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,inventory.exe,70
+2026-12-03T07:41:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,47
+2026-12-03T07:43:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,inventory.exe,38
+2026-12-03T07:44:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,24
+2026-12-03T07:45:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,94
+2026-12-03T07:51:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,75
+2026-12-03T07:53:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,88
+2026-12-03T07:53:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,95
+2026-12-03T07:58:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,inventory.exe,50
+2026-12-03T07:58:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,87
+2026-12-03T08:05:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,77
+2026-12-03T08:11:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,43
+2026-12-03T08:12:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,79
+2026-12-03T08:16:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,83
+2026-12-03T08:20:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,69
+2026-12-03T08:33:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,inventory.exe,28
+2026-12-03T08:35:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,6
+2026-12-03T08:35:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,10
+2026-12-03T08:38:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,inventory.exe,100
+2026-12-03T08:39:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,inventory.exe,56
+2026-12-03T08:45:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,49
+2026-12-03T08:49:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,browser.exe,65
+2026-12-03T08:52:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,37
+2026-12-03T08:56:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,inventory.exe,52
+2026-12-03T08:58:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,35
+2026-12-03T08:58:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,73
+2026-12-03T08:59:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,60
+2026-12-03T09:02:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,80
+2026-12-03T09:04:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,90
+2026-12-03T09:09:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,30
+2026-12-03T09:10:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,84
+2026-12-03T09:11:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,browser.exe,21
+2026-12-03T09:12:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,74
+2026-12-03T09:15:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,91
+2026-12-03T09:16:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,93
+2026-12-03T09:20:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,5
+2026-12-03T09:21:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,9
+2026-12-03T09:27:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,85
+2026-12-03T09:30:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,19
+2026-12-03T09:34:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,27
+2026-12-03T09:34:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,101
+2026-12-03T09:36:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,20
+2026-12-03T09:38:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,102
+2026-12-03T09:39:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,103
+2026-12-03T09:40:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,109
+2026-12-03T09:41:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.82,443,relay.nwlattice.example,route-export.exe,104
+2026-12-03T09:42:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,7
+2026-12-03T09:43:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,106
+2026-12-03T09:44:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,3
+2026-12-03T09:44:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,64
+2026-12-03T09:48:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionFailed,198.51.100.81,443,relay.nwlattice.example,route-export.exe,107
+2026-12-03T09:50:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,browser.exe,108
+2026-12-03T09:56:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,54
+2026-12-03T09:58:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,browser.exe,53
+2026-12-03T09:58:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,browser.exe,57
+2026-12-03T10:02:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,105
+2026-12-03T10:22:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,23
+2026-12-03T10:22:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,34
+2026-12-03T10:23:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,40
+2026-12-03T10:27:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.81,443,relay.nwlattice.example,route-export.exe,110
+2026-12-03T10:28:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,97
+2026-12-03T10:29:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,25
+2026-12-03T10:33:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,61
+2026-12-03T10:34:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,31
+2026-12-03T10:36:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,browser.exe,1
+2026-12-03T10:36:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,39
+2026-12-03T10:41:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,inventory.exe,15
+2026-12-03T10:43:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,17
+2026-12-03T10:44:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,14
+2026-12-03T10:45:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,2
+2026-12-03T10:45:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,inventory.exe,48
+2026-12-03T11:00:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,4
+2026-12-03T11:02:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,55
+2026-12-03T11:02:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,82
+2026-12-03T11:03:00Z,nwl-station-10,station-10.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,browser.exe,71
+2026-12-03T11:03:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,72
+2026-12-03T11:06:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,68
+2026-12-03T11:19:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,58
+2026-12-03T11:28:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,dispatch.exe,22
+2026-12-03T11:35:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,62
+2026-12-03T11:37:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,16
+2026-12-03T11:37:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,44
+2026-12-03T11:38:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,45
+2026-12-03T11:39:00Z,nwl-station-05,station-05.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,browser.exe,42
+2026-12-03T11:39:00Z,nwl-station-08,station-08.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,81
+2026-12-03T11:46:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,51
+2026-12-03T11:48:00Z,nwl-station-06,station-06.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,67
+2026-12-03T11:50:00Z,nwl-station-03,station-03.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,browser.exe,76
+2026-12-03T11:51:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,89
+2026-12-03T11:52:00Z,nwl-station-00,station-00.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,dispatch.exe,13
+2026-12-03T11:53:00Z,nwl-station-01,station-01.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,inventory.exe,26
+2026-12-03T11:58:00Z,nwl-station-02,station-02.nwlattice.example,ConnectionSuccess,198.51.100.12,443,dispatch.nwlattice.example,dispatch.exe,63
+2026-12-03T12:07:00Z,nwl-station-07,station-07.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,32
+2026-12-03T12:13:00Z,nwl-station-11,station-11.nwlattice.example,ConnectionSuccess,198.51.100.13,443,dispatch.nwlattice.example,dispatch.exe,36
+2026-12-03T12:19:00Z,nwl-station-09,station-09.nwlattice.example,ConnectionSuccess,198.51.100.11,443,dispatch.nwlattice.example,inventory.exe,46
+2026-12-03T12:26:00Z,nwl-station-04,station-04.nwlattice.example,ConnectionSuccess,198.51.100.10,443,dispatch.nwlattice.example,inventory.exe,29
+
+.create table EmailEvents (Timestamp:datetime, NetworkMessageId:string, SenderFromAddress:string, RecipientEmailAddress:string, Subject:string, EmailDirection:string, DeliveryAction:string)
+
+.ingest inline into table EmailEvents with (format='csv') <|
+2026-12-03T07:02:00Z,nwl-msg-0059,routing@nwlattice.example,operator-10@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:03:00Z,nwl-msg-0011,routing@nwlattice.example,operator-10@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:07:00Z,nwl-msg-0018,routing@nwlattice.example,operator-05@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:08:00Z,nwl-msg-0096,routing@nwlattice.example,operator-11@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:10:00Z,nwl-msg-0041,routing@nwlattice.example,operator-04@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:12:00Z,nwl-msg-0033,routing@nwlattice.example,operator-08@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:15:00Z,nwl-msg-0078,routing@nwlattice.example,operator-05@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:15:00Z,nwl-msg-0092,routing@nwlattice.example,operator-07@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T07:18:00Z,nwl-msg-0098,routing@nwlattice.example,operator-01@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:19:00Z,nwl-msg-0012,routing@nwlattice.example,operator-11@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:23:00Z,nwl-msg-0008,routing@nwlattice.example,operator-07@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:25:00Z,nwl-msg-0066,routing@nwlattice.example,operator-05@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:29:00Z,nwl-msg-0086,routing@nwlattice.example,operator-01@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:37:00Z,nwl-msg-0099,routing@nwlattice.example,operator-02@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T07:38:00Z,nwl-msg-0070,routing@nwlattice.example,operator-09@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:41:00Z,nwl-msg-0047,routing@nwlattice.example,operator-10@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:43:00Z,nwl-msg-0038,routing@nwlattice.example,operator-01@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:44:00Z,nwl-msg-0024,routing@nwlattice.example,operator-11@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T07:45:00Z,nwl-msg-0094,routing@nwlattice.example,operator-09@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T07:51:00Z,nwl-msg-0075,routing@nwlattice.example,operator-02@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T07:53:00Z,nwl-msg-0088,routing@nwlattice.example,operator-03@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:53:00Z,nwl-msg-0095,routing@nwlattice.example,operator-10@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T07:58:00Z,nwl-msg-0050,routing@nwlattice.example,operator-01@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T07:58:00Z,nwl-msg-0087,routing@nwlattice.example,operator-02@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:05:00Z,nwl-msg-0077,routing@nwlattice.example,operator-04@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T08:11:00Z,nwl-msg-0043,routing@nwlattice.example,operator-06@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:12:00Z,nwl-msg-0079,routing@nwlattice.example,operator-06@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T08:16:00Z,nwl-msg-0083,routing@nwlattice.example,operator-10@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:20:00Z,nwl-msg-0069,routing@nwlattice.example,operator-08@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T08:33:00Z,nwl-msg-0028,routing@nwlattice.example,operator-03@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T08:35:00Z,nwl-msg-0006,routing@nwlattice.example,operator-05@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T08:35:00Z,nwl-msg-0010,routing@nwlattice.example,operator-09@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:38:00Z,nwl-msg-0100,routing@nwlattice.example,operator-03@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T08:39:00Z,nwl-msg-0056,routing@nwlattice.example,operator-07@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:45:00Z,nwl-msg-0049,routing@nwlattice.example,operator-00@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:49:00Z,nwl-msg-0065,routing@nwlattice.example,operator-04@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:52:00Z,nwl-msg-0037,routing@nwlattice.example,operator-00@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T08:56:00Z,nwl-msg-0052,routing@nwlattice.example,operator-03@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T08:58:00Z,nwl-msg-0035,routing@nwlattice.example,operator-10@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T08:58:00Z,nwl-msg-0073,routing@nwlattice.example,operator-00@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T08:59:00Z,nwl-msg-0060,routing@nwlattice.example,operator-11@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T09:02:00Z,nwl-msg-0080,routing@nwlattice.example,operator-07@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T09:04:00Z,nwl-msg-0090,routing@nwlattice.example,operator-05@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:09:00Z,nwl-msg-0030,routing@nwlattice.example,operator-05@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:10:00Z,nwl-msg-0084,routing@nwlattice.example,operator-11@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:10:00Z,nwl-msg-0101,notices@route-review.nwlattice.example,operator-03@nwlattice.example,Route review,Inbound,Delivered
+2026-12-03T09:11:00Z,nwl-msg-0021,routing@nwlattice.example,operator-08@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T09:11:00Z,nwl-msg-0102,notices@route-review.nwlattice.example,operator-07@nwlattice.example,Route review,Inbound,Delivered
+2026-12-03T09:11:00Z,nwl-msg-0105,notices@other.nwlattice.example,operator-08@nwlattice.example,Route review,Inbound,Delivered
+2026-12-03T09:12:00Z,nwl-msg-0074,routing@nwlattice.example,operator-01@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T09:12:00Z,nwl-msg-0103,notices@route-review.nwlattice.example,operator-09@nwlattice.example,Route review,Inbound,Blocked
+2026-12-03T09:13:00Z,nwl-msg-0104,notices@route-review.nwlattice.example,operator-10@nwlattice.example,Route review,Inbound,Delivered
+2026-12-03T09:15:00Z,nwl-msg-0091,routing@nwlattice.example,operator-06@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T09:16:00Z,nwl-msg-0093,routing@nwlattice.example,operator-08@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T09:20:00Z,nwl-msg-0005,routing@nwlattice.example,operator-04@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T09:21:00Z,nwl-msg-0009,routing@nwlattice.example,operator-08@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T09:27:00Z,nwl-msg-0085,routing@nwlattice.example,operator-00@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:30:00Z,nwl-msg-0019,routing@nwlattice.example,operator-06@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:34:00Z,nwl-msg-0027,routing@nwlattice.example,operator-02@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:36:00Z,nwl-msg-0020,routing@nwlattice.example,operator-07@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T09:42:00Z,nwl-msg-0007,routing@nwlattice.example,operator-06@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T09:44:00Z,nwl-msg-0003,routing@nwlattice.example,operator-02@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T09:44:00Z,nwl-msg-0064,routing@nwlattice.example,operator-03@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:56:00Z,nwl-msg-0054,routing@nwlattice.example,operator-05@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T09:58:00Z,nwl-msg-0053,routing@nwlattice.example,operator-04@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T09:58:00Z,nwl-msg-0057,routing@nwlattice.example,operator-08@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T10:22:00Z,nwl-msg-0023,routing@nwlattice.example,operator-10@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T10:22:00Z,nwl-msg-0034,routing@nwlattice.example,operator-09@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T10:23:00Z,nwl-msg-0040,routing@nwlattice.example,operator-03@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T10:28:00Z,nwl-msg-0097,routing@nwlattice.example,operator-00@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T10:29:00Z,nwl-msg-0025,routing@nwlattice.example,operator-00@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T10:33:00Z,nwl-msg-0061,routing@nwlattice.example,operator-00@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T10:34:00Z,nwl-msg-0031,routing@nwlattice.example,operator-06@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T10:36:00Z,nwl-msg-0001,routing@nwlattice.example,operator-00@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T10:36:00Z,nwl-msg-0039,routing@nwlattice.example,operator-02@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T10:41:00Z,nwl-msg-0015,routing@nwlattice.example,operator-02@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T10:43:00Z,nwl-msg-0017,routing@nwlattice.example,operator-04@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T10:44:00Z,nwl-msg-0014,routing@nwlattice.example,operator-01@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T10:45:00Z,nwl-msg-0002,routing@nwlattice.example,operator-01@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T10:45:00Z,nwl-msg-0048,routing@nwlattice.example,operator-11@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:00:00Z,nwl-msg-0004,routing@nwlattice.example,operator-03@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:02:00Z,nwl-msg-0055,routing@nwlattice.example,operator-06@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:02:00Z,nwl-msg-0082,routing@nwlattice.example,operator-09@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:03:00Z,nwl-msg-0071,routing@nwlattice.example,operator-10@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:03:00Z,nwl-msg-0072,routing@nwlattice.example,operator-11@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:06:00Z,nwl-msg-0068,routing@nwlattice.example,operator-07@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:19:00Z,nwl-msg-0058,routing@nwlattice.example,operator-09@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:28:00Z,nwl-msg-0022,routing@nwlattice.example,operator-09@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T11:35:00Z,nwl-msg-0062,routing@nwlattice.example,operator-01@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:37:00Z,nwl-msg-0016,routing@nwlattice.example,operator-03@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T11:37:00Z,nwl-msg-0044,routing@nwlattice.example,operator-07@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T11:38:00Z,nwl-msg-0045,routing@nwlattice.example,operator-08@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:39:00Z,nwl-msg-0042,routing@nwlattice.example,operator-05@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:39:00Z,nwl-msg-0081,routing@nwlattice.example,operator-08@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:46:00Z,nwl-msg-0051,routing@nwlattice.example,operator-02@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:48:00Z,nwl-msg-0067,routing@nwlattice.example,operator-06@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:50:00Z,nwl-msg-0076,routing@nwlattice.example,operator-03@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:51:00Z,nwl-msg-0089,routing@nwlattice.example,operator-04@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T11:52:00Z,nwl-msg-0013,routing@nwlattice.example,operator-00@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T11:53:00Z,nwl-msg-0026,routing@nwlattice.example,operator-01@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T11:58:00Z,nwl-msg-0063,routing@nwlattice.example,operator-02@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T12:07:00Z,nwl-msg-0032,routing@nwlattice.example,operator-07@nwlattice.example,Route review,Intra-org,Delivered
+2026-12-03T12:13:00Z,nwl-msg-0036,routing@nwlattice.example,operator-11@nwlattice.example,Manifest ready,Intra-org,Delivered
+2026-12-03T12:19:00Z,nwl-msg-0046,routing@nwlattice.example,operator-09@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+2026-12-03T12:26:00Z,nwl-msg-0029,routing@nwlattice.example,operator-04@nwlattice.example,Weekly dispatch,Intra-org,Delivered
+
+.create table IdentityLogonEvents (Timestamp:datetime, ActionType:string, AccountName:string, AccountUpn:string, Application:string, IPAddress:string)
+
+.ingest inline into table IdentityLogonEvents with (format='csv') <|
+2026-12-03T07:02:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T07:03:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T07:07:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T07:08:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T07:10:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T07:12:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T07:15:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T07:15:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T07:18:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T07:19:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T07:23:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T07:25:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T07:29:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T07:37:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T07:38:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T07:41:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T07:43:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T07:44:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T07:45:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T07:51:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T07:53:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T07:53:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T07:58:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T07:58:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T08:05:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T08:11:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T08:12:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T08:16:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T08:20:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T08:33:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T08:35:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T08:35:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T08:38:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T08:39:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T08:45:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T08:49:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T08:52:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T08:56:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T08:58:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T08:58:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T08:59:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T09:02:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T09:04:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T09:09:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T09:10:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T09:11:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T09:12:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T09:15:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T09:16:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T09:20:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T09:21:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T09:27:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T09:30:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T09:32:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T09:34:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T09:36:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T09:39:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T09:41:00Z,LogonFailed,operator-10,operator-10@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T09:42:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T09:44:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T09:44:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T09:44:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T09:45:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T09:56:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T09:58:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T09:58:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T10:00:00Z,LogonFailed,operator-03,operator-03@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T10:01:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,203.0.113.77
+2026-12-03T10:22:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T10:22:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T10:23:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T10:28:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T10:29:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T10:33:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T10:34:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T10:36:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T10:36:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T10:41:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T10:43:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T10:44:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T10:45:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T10:45:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T11:00:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T11:02:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T11:02:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T11:03:00Z,LogonSuccess,operator-10,operator-10@nwlattice.example,Dispatch Portal,192.0.2.30
+2026-12-03T11:03:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T11:06:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T11:19:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T11:28:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T11:35:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T11:37:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T11:37:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T11:38:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T11:39:00Z,LogonSuccess,operator-05,operator-05@nwlattice.example,Dispatch Portal,192.0.2.25
+2026-12-03T11:39:00Z,LogonSuccess,operator-08,operator-08@nwlattice.example,Dispatch Portal,192.0.2.28
+2026-12-03T11:46:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T11:48:00Z,LogonSuccess,operator-06,operator-06@nwlattice.example,Dispatch Portal,192.0.2.26
+2026-12-03T11:50:00Z,LogonSuccess,operator-03,operator-03@nwlattice.example,Dispatch Portal,192.0.2.23
+2026-12-03T11:51:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24
+2026-12-03T11:52:00Z,LogonSuccess,operator-00,operator-00@nwlattice.example,Dispatch Portal,192.0.2.20
+2026-12-03T11:53:00Z,LogonSuccess,operator-01,operator-01@nwlattice.example,Dispatch Portal,192.0.2.21
+2026-12-03T11:58:00Z,LogonSuccess,operator-02,operator-02@nwlattice.example,Dispatch Portal,192.0.2.22
+2026-12-03T12:07:00Z,LogonSuccess,operator-07,operator-07@nwlattice.example,Dispatch Portal,192.0.2.27
+2026-12-03T12:13:00Z,LogonSuccess,operator-11,operator-11@nwlattice.example,Dispatch Portal,192.0.2.31
+2026-12-03T12:19:00Z,LogonSuccess,operator-09,operator-09@nwlattice.example,Dispatch Portal,192.0.2.29
+2026-12-03T12:26:00Z,LogonSuccess,operator-04,operator-04@nwlattice.example,Dispatch Portal,192.0.2.24

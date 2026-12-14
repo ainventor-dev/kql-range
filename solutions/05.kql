@@ -1,0 +1,4 @@
+let SourceIP = "203.0.113.77";
+DeviceLogonEvents
+| where RemoteIP == SourceIP and LogonType == "RemoteInteractive" and ActionType == "LogonSuccess"
+| project DeviceName, AccountName, ReportId
